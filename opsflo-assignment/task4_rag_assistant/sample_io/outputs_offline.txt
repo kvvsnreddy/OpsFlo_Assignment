@@ -1,0 +1,49 @@
+
+QUESTION: Why is the conveyor belt vibrating?
+  CHUNK 1 [conveyor_maintenance.txt, distance 0.454]: Conveyor belt vibration: Common causes are loose belt tension, misaligned rollers, worn bearings and material build-up on pulleys. Stop the conveyor, lock it out, then check each of these.
+  CHUNK 2 [conveyor_maintenance.txt, distance 0.529]: Conveyor belt inspection: Check belt tension weekly. Look for frayed edges, cuts and uneven wear. Confirm the belt tracks centrally on the pulleys.
+  CHUNK 3 [conveyor_maintenance.txt, distance 0.735]: Conveyor lubrication: Lubricate roller bearings every 500 operating hours. Do not get lubricant on the belt surface.
+ANSWER (extractive): [conveyor_maintenance.txt] Conveyor belt vibration: Common causes are loose belt tension, misaligned rollers, worn bearings and material build-up on pulleys. Stop the conveyor, lock it out, then check each of these.
+
+QUESTION: How do I inspect a conveyor belt?
+  CHUNK 1 [conveyor_maintenance.txt, distance 0.411]: Conveyor belt inspection: Check belt tension weekly. Look for frayed edges, cuts and uneven wear. Confirm the belt tracks centrally on the pulleys.
+  CHUNK 2 [conveyor_maintenance.txt, distance 0.564]: Conveyor belt vibration: Common causes are loose belt tension, misaligned rollers, worn bearings and material build-up on pulleys. Stop the conveyor, lock it out, then check each of these.
+  CHUNK 3 [conveyor_maintenance.txt, distance 0.735]: Conveyor lubrication: Lubricate roller bearings every 500 operating hours. Do not get lubricant on the belt surface.
+ANSWER (extractive): [conveyor_maintenance.txt] Conveyor belt inspection: Check belt tension weekly. Look for frayed edges, cuts and uneven wear. Confirm the belt tracks centrally on the pulleys.
+
+QUESTION: What should I do if a motor is overheating?
+  CHUNK 1 [motor_troubleshooting.txt, distance 0.513]: Motor overheating: Check for blocked cooling vents, excessive load, voltage imbalance and worn bearings. Let the motor cool before restarting.
+  CHUNK 2 [motor_troubleshooting.txt, distance 0.667]: Motor burning smell or smoke: Stop the motor immediately, isolate the power supply and have a qualified electrician test the winding insulation.
+  CHUNK 3 [motor_troubleshooting.txt, distance 0.787]: Motor will not start: Check the power supply, fuses, overload relay and contactor.
+ANSWER (extractive): [motor_troubleshooting.txt] Motor overheating: Check for blocked cooling vents, excessive load, voltage imbalance and worn bearings. Let the motor cool before restarting.
+
+QUESTION: What should I do before repairs?
+  CHUNK 1 [safety_and_sensors.txt, distance 0.625]: Lockout tagout before repairs: Switch off the equipment, isolate every energy source, apply a personal lock and tag, release stored energy, and verify zero energy before starting work.
+  CHUNK 2 [motor_troubleshooting.txt, distance 0.838]: Motor overheating: Check for blocked cooling vents, excessive load, voltage imbalance and worn bearings. Let the motor cool before restarting.
+ANSWER (extractive): [safety_and_sensors.txt] Lockout tagout before repairs: Switch off the equipment, isolate every energy source, apply a personal lock and tag, release stored energy, and verify zero energy before starting work.
+
+QUESTION: How often should sensors be calibrated?
+  CHUNK 1 [safety_and_sensors.txt, distance 0.423]: Sensor calibration schedule: Calibrate temperature and pressure sensors every six months and record the results.
+  CHUNK 2 [safety_and_sensors.txt, distance 0.603]: Temperature sensor showing no reading: Inspect the wiring and connectors, check the sensor supply voltage and compare against a calibrated reference thermometer.
+ANSWER (extractive): [safety_and_sensors.txt] Sensor calibration schedule: Calibrate temperature and pressure sensors every six months and record the results.
+
+QUESTION: How often should roller bearings be lubricated?
+  CHUNK 1 [conveyor_maintenance.txt, distance 0.426]: Conveyor lubrication: Lubricate roller bearings every 500 operating hours. Do not get lubricant on the belt surface.
+  CHUNK 2 [conveyor_maintenance.txt, distance 0.811]: Conveyor belt vibration: Common causes are loose belt tension, misaligned rollers, worn bearings and material build-up on pulleys. Stop the conveyor, lock it out, then check each of these.
+ANSWER (extractive): [conveyor_maintenance.txt] Conveyor lubrication: Lubricate roller bearings every 500 operating hours. Do not get lubricant on the belt surface.
+
+QUESTION: The temperature sensor shows no reading, what do I check?
+  CHUNK 1 [safety_and_sensors.txt, distance 0.438]: Temperature sensor showing no reading: Inspect the wiring and connectors, check the sensor supply voltage and compare against a calibrated reference thermometer.
+  CHUNK 2 [safety_and_sensors.txt, distance 0.694]: Sensor calibration schedule: Calibrate temperature and pressure sensors every six months and record the results.
+ANSWER (extractive): [safety_and_sensors.txt] Temperature sensor showing no reading: Inspect the wiring and connectors, check the sensor supply voltage and compare against a calibrated reference thermometer.
+
+QUESTION: A motor has a burning smell, what now?
+  CHUNK 1 [motor_troubleshooting.txt, distance 0.578]: Motor burning smell or smoke: Stop the motor immediately, isolate the power supply and have a qualified electrician test the winding insulation.
+  CHUNK 2 [motor_troubleshooting.txt, distance 0.795]: Motor overheating: Check for blocked cooling vents, excessive load, voltage imbalance and worn bearings. Let the motor cool before restarting.
+ANSWER (extractive): [motor_troubleshooting.txt] Motor burning smell or smoke: Stop the motor immediately, isolate the power supply and have a qualified electrician test the winding insulation.
+
+QUESTION: Who invented the telephone?
+ANSWER (refused): The knowledge base does not provide sufficient information.
+
+QUESTION: What is the warranty period of the hydraulic press?
+ANSWER (refused): The knowledge base does not provide sufficient information.

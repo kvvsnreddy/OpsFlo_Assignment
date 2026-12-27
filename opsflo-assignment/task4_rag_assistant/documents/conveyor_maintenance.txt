@@ -1,0 +1,5 @@
+Conveyor belt inspection: Check belt tension weekly. Look for frayed edges, cuts and uneven wear. Confirm the belt tracks centrally on the pulleys.
+
+Conveyor belt vibration: Common causes are loose belt tension, misaligned rollers, worn bearings and material build-up on pulleys. Stop the conveyor, lock it out, then check each of these.
+
+Conveyor lubrication: Lubricate roller bearings every 500 operating hours. Do not get lubricant on the belt surface.

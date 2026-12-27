@@ -1,0 +1,52 @@
+{
+  "id": 1,
+  "category": "Electrical",
+  "priority": "High",
+  "reason": "matched category terms ['wir', 'motor'], severity terms ['damaged']",
+  "complaint": "Motor wiring is damaged",
+  "method": "rules"
+}
+{
+  "id": 2,
+  "category": "Mechanical",
+  "priority": "Medium",
+  "reason": "matched category terms ['belt', 'noise'], severity terms []",
+  "complaint": "Conveyor belt is making unusual noises",
+  "method": "rules"
+}
+{
+  "id": 3,
+  "category": "Sensor",
+  "priority": "Medium",
+  "reason": "matched category terms ['sensor'], severity terms []",
+  "complaint": "Temperature sensor is not responding",
+  "method": "rules"
+}
+{
+  "id": 4,
+  "category": "Unknown",
+  "priority": "High",
+  "reason": "matched category terms [], severity terms ['stopp']",
+  "complaint": "The machine suddenly stopped working",
+  "method": "rules"
+}
+{
+  "id": 5,
+  "category": "Unknown",
+  "priority": "Low",
+  "reason": "matched category terms [], severity terms ['minor', 'paint']",
+  "complaint": "Minor paint scratch on the guard panel",
+  "method": "rules"
+}
+{
+  "id": 6,
+  "category": "Unknown",
+  "priority": "Medium",
+  "reason": "matched category terms [], severity terms []",
+  "complaint": "Something is wrong with the machine",
+  "method": "rules"
+}
+{
+  "complaint": "ok",
+  "error": "Complaint is too short."
+}

@@ -1,0 +1,5 @@
+Lockout tagout before repairs: Switch off the equipment, isolate every energy source, apply a personal lock and tag, release stored energy, and verify zero energy before starting work.
+
+Temperature sensor showing no reading: Inspect the wiring and connectors, check the sensor supply voltage and compare against a calibrated reference thermometer.
+
+Sensor calibration schedule: Calibrate temperature and pressure sensors every six months and record the results.

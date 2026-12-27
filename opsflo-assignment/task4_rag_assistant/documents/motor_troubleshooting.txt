@@ -1,0 +1,5 @@
+Motor overheating: Check for blocked cooling vents, excessive load, voltage imbalance and worn bearings. Let the motor cool before restarting.
+
+Motor burning smell or smoke: Stop the motor immediately, isolate the power supply and have a qualified electrician test the winding insulation.
+
+Motor will not start: Check the power supply, fuses, overload relay and contactor.
